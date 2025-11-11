@@ -1,0 +1,45 @@
+.container {
+  flex: 1;
+  min-width: 300px;
+}
+
+.title {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.listArea {
+  min-height: 400px;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border: 2px dashed #dee2e6;
+  transition: all 0.2s ease;
+
+  &.dragOver {
+    background-color: #e9ecef;
+    border-color: #007bff;
+  }
+}
+
+.emptyState {
+  text-align: center;
+  color: #999;
+  margin-top: 2rem;
+  font-size: 1rem;
+  font-style: italic;
+}
+
+.itemWrapper {
+  transition: all 0.2s ease;
+
+  &.dragging {
+    opacity: 0.5;
+  }
+
+  &.dragOver {
+    transform: scale(1.02);
+  }
+}
